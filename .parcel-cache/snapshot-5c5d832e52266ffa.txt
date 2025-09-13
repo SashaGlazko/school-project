@@ -1,7 +1,7 @@
 3758
 82D:\projects\school-project\node_modules\@parcel\markdown-ansi\src\markdown-ansi.js134022554820483988 0
 50D:\projects\school-project\node_modules\@parcel\fs134022554845711170 1
-39D:\projects\school-project\package.json134022555458399718 0
+39D:\projects\school-project\package.json134022697418314213 0
 90D:\projects\school-project\node_modules\@parcel\core\test\fixtures\custom-format-infer-ext134022554848463173 1
 94D:\projects\school-project\node_modules\@parcel\runtime-browser-hmr\src\loaders\.eslintrc.json134022554835952886 0
 92D:\projects\school-project\node_modules\@swc\helpers\_\_assert_this_initialized\package.json134022554821183780 0

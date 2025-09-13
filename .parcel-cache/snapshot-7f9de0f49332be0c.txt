@@ -1,11 +1,11 @@
-3738
+3758
 82D:\projects\school-project\node_modules\@parcel\markdown-ansi\src\markdown-ansi.js134022554820483988 0
 50D:\projects\school-project\node_modules\@parcel\fs134022554845711170 1
-39D:\projects\school-project\package.json134022555458399718 0
+39D:\projects\school-project\package.json134022697418314213 0
 90D:\projects\school-project\node_modules\@parcel\core\test\fixtures\custom-format-infer-ext134022554848463173 1
 94D:\projects\school-project\node_modules\@parcel\runtime-browser-hmr\src\loaders\.eslintrc.json134022554835952886 0
 92D:\projects\school-project\node_modules\@swc\helpers\_\_assert_this_initialized\package.json134022554821183780 0
-31D:\projects\school-project\dist134022685352759251 1
+31D:\projects\school-project\dist134022691970532645 1
 69D:\projects\school-project\node_modules\@parcel\cache\lib\IDBCache.js134022554825376047 0
 115D:\projects\school-project\node_modules\node-gyp-build-optional-packages\node_modules\detect-libc\lib\filesystem.js134022554842874755 0
 57D:\projects\school-project\node_modules\semver\preload.js134022554817634505 0
@@ -423,6 +423,7 @@
 67D:\projects\school-project\node_modules\@parcel\utils\src\is-url.js134022554843708994 0
 50D:\projects\school-project\node_modules\color-name134022554812001680 1
 49D:\projects\school-project\node_modules\commander134022554836855672 1
+62D:\projects\school-project\dist\school-project.3372f1e0.js.map134022691970522676 0
 60D:\projects\school-project\node_modules\globals\globals.json134022554815377951 0
 52D:\projects\school-project\node_modules\lmdb\keys.js134022554819963037 0
 89D:\projects\school-project\node_modules\lmdb\dependencies\lmdb\libraries\liblmdb\Makefile134022554816532920 0
@@ -587,7 +588,7 @@
 66D:\projects\school-project\node_modules\picocolors\picocolors.d.ts134022554812021632 0
 56D:\projects\school-project\node_modules\@parcel\rust\src134022554825865885 1
 69D:\projects\school-project\node_modules\weak-lru-cache\dist\index.cjs134022554813130149 0
-42D:\projects\school-project\dist\index.html134022685352749282 0
+42D:\projects\school-project\dist\index.html134022691970502724 0
 57D:\projects\school-project\node_modules\commander\esm.mjs134022554836855672 0
 66D:\projects\school-project\node_modules\utility-types\CHANGELOG.md134022554815597369 0
 77D:\projects\school-project\node_modules\@swc\helpers\_\_decorate\package.json134022554821680132 0
@@ -1017,6 +1018,7 @@
 111D:\projects\school-project\node_modules\msgpackr-extract\node_modules\.bin\node-gyp-build-optional-packages.cmd134022554848742419 0
 50D:\projects\school-project\node_modules\parcel\lib134022554842008778 1
 61D:\projects\school-project\node_modules\sass\types\index.d.ts134022555452877816 0
+59D:\projects\school-project\dist\photo-slider-3.28b70bfd.png134022691970373086 0
 57D:\projects\school-project\node_modules\sass\types\legacy134022555452948556 1
 63D:\projects\school-project\node_modules\sass\types\options.d.ts134022555452938581 0
 55D:\projects\school-project\node_modules\sass\types\util134022555452948556 1
@@ -1997,6 +1999,7 @@
 71D:\projects\school-project\node_modules\caniuse-lite\data\regions\PE.js134022554826126260 0
 71D:\projects\school-project\node_modules\caniuse-lite\data\regions\PF.js134022554826147520 0
 71D:\projects\school-project\node_modules\caniuse-lite\data\regions\PH.js134022554826157497 0
+57D:\projects\school-project\dist\what-we-do-2.c9091c1d.png134022691963334214 0
 57D:\projects\school-project\dist\what-we-do-2.7caf0e75.jpg134022654925244341 0
 73D:\projects\school-project\node_modules\@swc\helpers\_\index\package.json134022554822708937 0
 71D:\projects\school-project\node_modules\caniuse-lite\data\regions\PL.js134022554826197389 0
@@ -2702,6 +2705,7 @@
 65D:\projects\school-project\node_modules\@parcel\packager-wasm\src134022554836263051 1
 98D:\projects\school-project\node_modules\@swc\helpers\_\_tagged_template_literal_loose\package.json134022554822214070 0
 94D:\projects\school-project\node_modules\@swc\helpers\_\_skip_first_generator_next\package.json134022554822164207 0
+48D:\projects\school-project\dist\Air.340878e2.svg134022691963334214 0
 111D:\projects\school-project\node_modules\@parcel\workers\test\integration\workerfarm\resolve-shared-reference.js134022554824243577 0
 96D:\projects\school-project\node_modules\@swc\helpers\_\_possible_constructor_return\package.json134022554822089042 0
 79D:\projects\school-project\node_modules\@parcel\watcher\src\wasm\WasmBackend.cc134022554816532920 0
@@ -2800,6 +2804,7 @@
 65D:\projects\school-project\node_modules\@swc\helpers\src\_set.mjs134022554823512387 0
 74D:\projects\school-project\node_modules\@parcel\events\src\ValueEmitter.js134022554847134539 0
 83D:\projects\school-project\node_modules\@swc\helpers\src\_sliced_to_array_loose.mjs134022554823532335 0
+57D:\projects\school-project\dist\what-we-do-1.be3f061c.jpg134022691962779633 0
 52D:\projects\school-project\dist\photo-1.1b30a8e5.jpg134022680022626110 0
 70D:\projects\school-project\node_modules\@parcel\runtime-js\src\helpers134022554834985111 1
 77D:\projects\school-project\node_modules\@swc\helpers\src\_super_prop_base.mjs134022554823542307 0
@@ -2966,6 +2971,7 @@
 87D:\projects\school-project\node_modules\@swc\helpers\cjs\_skip_first_generator_next.cjs134022554818235110 0
 85D:\projects\school-project\node_modules\@swc\helpers\cjs\_tagged_template_literal.cjs134022554818375927 0
 91D:\projects\school-project\node_modules\@swc\helpers\cjs\_tagged_template_literal_loose.cjs134022554818355979 0
+59D:\projects\school-project\dist\photo-slider-1.076de2c3.jpg134022691962779633 0
 67D:\projects\school-project\node_modules\@swc\helpers\cjs\_throw.cjs134022554818395872 0
 57D:\projects\school-project\node_modules\@parcel\cache\lib134022554825437026 1
 81D:\projects\school-project\node_modules\@swc\helpers\cjs\_to_consumable_array.cjs134022554818446791 0
@@ -3124,6 +3130,7 @@
 87D:\projects\school-project\node_modules\@parcel\watcher\src\watchman\WatchmanBackend.hh134022554817603495 0
 61D:\projects\school-project\node_modules\@parcel\fs\index.d.ts134022554845711170 0
 79D:\projects\school-project\node_modules\@parcel\watcher\src\wasm\WasmBackend.hh134022554817533676 0
+51D:\projects\school-project\dist\Shapes.e235b751.png134022691963334214 0
 87D:\projects\school-project\node_modules\@parcel\watcher\src\shared\BruteForceBackend.hh134022554817134754 0
 83D:\projects\school-project\node_modules\@parcel\watcher\src\linux\InotifyBackend.cc134022554816372351 0
 57D:\projects\school-project\node_modules\@parcel\utils\lib134022554844004497 1
@@ -3271,6 +3278,7 @@
 87D:\projects\school-project\node_modules\@parcel\core\test\fixtures\glob-like\[entry].js134022554847529640 0
 78D:\projects\school-project\node_modules\@parcel\transformer-babel\src\utils.js134022554833652976 0
 79D:\projects\school-project\node_modules\@parcel\transformer-babel\lib\babel7.js134022554833542261 0
+54D:\projects\school-project\dist\icon-item.058de16e.svg134022691970332023 0
 79D:\projects\school-project\node_modules\@parcel\transformer-babel\lib\config.js134022554833582149 0
 77D:\projects\school-project\node_modules\@parcel\transformer-babel\lib\flow.js134022554833602097 0
 76D:\projects\school-project\node_modules\@parcel\transformer-babel\lib\jsx.js134022554833622043 0
@@ -3280,6 +3288,7 @@
 69D:\projects\school-project\node_modules\@parcel\source-map\index.d.ts134022554820717448 0
 74D:\projects\school-project\node_modules\@parcel\error-overlay\src\index.js134022554820667582 0
 71D:\projects\school-project\node_modules\@parcel\source-map\package.json134022554818845722 0
+52D:\projects\school-project\dist\photo-1.07175103.jpg134022691963334214 0
 114D:\projects\school-project\node_modules\@parcel\source-map\parcel_sourcemap_wasm\dist-web\parcel_sourcemap_wasm.js134022554818686162 0
 90D:\projects\school-project\node_modules\@parcel\source-map\parcel_sourcemap_node\artifacts134022554820454066 1
 84D:\projects\school-project\node_modules\@parcel\source-map\parcel_sourcemap_node\src134022554820657609 1
@@ -3597,6 +3606,7 @@
 70D:\projects\school-project\node_modules\@parcel\core\src\loadDotEnv.js134022554847890831 0
 98D:\projects\school-project\node_modules\@parcel\core\test\fixtures\library-scopehoist\package.json134022554848532979 0
 110D:\projects\school-project\node_modules\@parcel\core\test\fixtures\invalid-target-source-not-file\package.json134022554848523008 0
+52D:\projects\school-project\dist\photo-2.fbbcc8ad.jpg134022691970373086 0
 110D:\projects\school-project\node_modules\@parcel\core\test\fixtures\invalid-target-source-not-file\src\index.js134022554847850938 0
 64D:\projects\school-project\node_modules\@lezer\lr\dist\index.cjs134022554816372351 0
 109D:\projects\school-project\node_modules\@parcel\core\test\fixtures\invalid-target-source-missing\package.json134022554848513040 0
@@ -3720,20 +3730,30 @@
 67D:\projects\school-project\node_modules\.bin\update-browserslist-db134022554848742419 0
 71D:\projects\school-project\node_modules\.bin\update-browserslist-db.cmd134022554848742419 0
 48D:\projects\school-project\dist\Air.a3e20b2a.svg134022680022576247 0
+50D:\projects\school-project\dist\arrow.901d7980.svg134022691962789611 0
+67D:\projects\school-project\dist\cropped-cropped-ë³öåþ1.690b003a.jpg134022691970373086 0
 67D:\projects\school-project\dist\cropped-cropped-ë³öåþ1.78e7f863.jpg134022680023070470 0
 58D:\projects\school-project\dist\facebook-blue.9394073a.svg134022569279686030 0
 55D:\projects\school-project\dist\icon-close.27265d2d.svg134022680022536358 0
+55D:\projects\school-project\dist\icon-close.83c4b107.svg134022691963334214 0
 59D:\projects\school-project\dist\instagram-blue.f60de9d8.svg134022569279676059 0
 54D:\projects\school-project\dist\man-photo.90d8da25.png134022657104883129 0
+49D:\projects\school-project\dist\Menu.0fcc0e0f.svg134022691962789611 0
 49D:\projects\school-project\dist\Menu.d0277fa0.svg134022680022576247 0
 52D:\projects\school-project\dist\photo-2.d1f307e3.jpg134022680022596192 0
 52D:\projects\school-project\dist\photo-3.5b57d478.jpg134022680023050533 0
+52D:\projects\school-project\dist\photo-3.93bdf186.jpg134022691962789611 0
+59D:\projects\school-project\dist\photo-slider-2.689729c3.png134022691963334214 0
 67D:\projects\school-project\dist\school-project.2103b895.css.2732.47134022569280164752 0
 63D:\projects\school-project\dist\school-project.2103b895.css.map134022682574450112 0
+58D:\projects\school-project\dist\school-project.3372f1e0.js134022691970502724 0
 59D:\projects\school-project\dist\school-project.af20ad6e.css134022555106682668 0
 63D:\projects\school-project\dist\school-project.af20ad6e.css.map134022555106742514 0
+59D:\projects\school-project\dist\school-project.e9127c67.css134022691970502724 0
+63D:\projects\school-project\dist\school-project.e9127c67.css.map134022691970532645 0
 59D:\projects\school-project\dist\slider_photo_3.666d5470.jpg134022641304797269 0
 57D:\projects\school-project\dist\twitter-blue.2660aedd.svg134022569280094935 0
 52D:\projects\school-project\dist\twitter.39a0e250.svg134022569279676059 0
 57D:\projects\school-project\dist\what-we-do-1.6d9828a7.jpg134022680022626110 0
+57D:\projects\school-project\dist\what-we-do-3.5821fc0e.jpg134022691970383061 0
 57D:\projects\school-project\dist\what-we-do-3.8710b5f3.jpg134022680023170186 0
